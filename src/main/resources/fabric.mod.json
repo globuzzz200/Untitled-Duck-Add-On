@@ -1,0 +1,43 @@
+{
+    "schemaVersion": 1,
+    "id": "untitled-duck-addon",
+    "version": "${version}",
+    "name": "Untitled Duck Add-on",
+    "description": "Quality of life tweaks for Untitled Duck Mod - prevents fish feeding and replaces caught fish with kelp",
+    "authors": [
+        "Modpack Team"
+    ],
+    "contact": {
+        "issues": "https://github.com/modpack/duck-addon/issues"
+    },
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.untitledduck.addon.DuckAddon"
+        ],
+        "client": [
+            "com.untitledduck.addon.client.DuckAddonClient"
+        ],
+        "modmenu": [
+            "com.untitledduck.addon.config.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "untitled-duck-addon.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.16.14",
+        "fabric": "*",
+        "minecraft": ">=1.21.1",
+        "java": ">=21"
+    },
+    "suggests": {
+        "untitledduckmod": "*"
+    },
+    "custom": {
+        "modmenu": {
+            "description": "Tweaks duck behavior - prevents fish feeding and makes ducks catch kelp instead of fish"
+        }
+    }
+}

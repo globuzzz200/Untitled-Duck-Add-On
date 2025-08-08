@@ -1,0 +1,16 @@
+{
+    "required": false,
+    "minVersion": "0.8",
+    "package": "com.untitledduck.addon.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "refmap": "untitled-duck-addon.refmap.json",
+    "mixins": [
+        "GoosePickupAndEquipMixin"
+    ],
+    "client": [
+    ],
+    "plugin": "com.untitledduck.addon.mixin.DuckAddonMixinPlugin",
+    "injectors": {
+        "defaultRequire": 0
+    }
+}
